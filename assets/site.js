@@ -1,0 +1,1 @@
+document.querySelectorAll('#year').forEach(x=>x.textContent=new Date().getFullYear());document.querySelectorAll('.group').forEach(g=>g.addEventListener('toggle',()=>{if(g.open)document.querySelectorAll('.group[open]').forEach(x=>{if(x!==g)x.open=false})}));
